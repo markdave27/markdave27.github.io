@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drive Backup Checker</title>
+<link rel="icon" href="../drive-backup-checker/icon.png">
+<style>
+:root { --ground:#F2F4F3; --ink:#14283A; --muted:#4A5B69; --accent:#1D4A6E; --card:#FFFFFF; --line:#D3E2EF; }
+@media (prefers-color-scheme: dark) {
+  :root { --ground:#0D1318; --ink:#E6EEF4; --muted:#A7B6C2; --accent:#9CC3E6; --card:#15202A; --line:#1D3B55; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--ground); color:var(--ink); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+a { color: var(--accent); }
+header.brand { display:flex; align-items:center; gap:16px; margin-bottom:24px; }
+header.brand img { width:72px; height:72px; border-radius:18px; }
+h1 { font-size: 30px; line-height:1.2; margin: 0; }
+h2 { font-size: 21px; margin-top: 32px; }
+.lede { font-size: 19px; color: var(--muted); }
+.card { background: var(--card); border:1px solid var(--line); border-radius: 14px; padding: 4px 20px; margin: 20px 0; }
+footer { margin-top: 48px; color: var(--muted); font-size: 15px; border-top:1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+<header class="brand"><img src="logo.png" alt=""><h1>Drive Backup Checker</h1></header>
+<p class="lede">Find out which photos and videos on your Android phone are already backed up to your Google Drive, upload the ones that are missing, and free up space safely.</p>
+<div class="card">
+<h2>What it does</h2>
+<ul>
+<li><strong>Checks your backup.</strong> Compares the photos and videos on your phone with the files in your own Google Drive, by exact file name and size.</li>
+<li><strong>Uploads what's missing.</strong> Sends only the files that are not in Drive yet, into a folder you choose.</li>
+<li><strong>Frees up space.</strong> Deletes the phone copies of files that are confirmed to be in Drive, only when you ask and confirm.</li>
+</ul>
+</div>
+<h2>Your privacy</h2>
+<p>The app has no server of its own. It talks only to your Google account, directly from your phone. It has no ads, no analytics and no tracking. It never renames, moves or deletes anything already in your Drive, and replaces a Drive file only if you choose "Overwrite" for it. Read the full <a href="privacy/">privacy policy</a>.</p>
+<h2>Removing access</h2>
+<p>You can sign out in the app at any time, or remove the app's access to your Google account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h2>Support</h2>
+<p>Questions or problems: <a href="mailto:buddylabsph@gmail.com">buddylabsph@gmail.com</a>, or use the bug report button in the app.</p>
+<p style="color:var(--muted);font-size:15px">Google Drive is a trademark of Google LLC. This app is not made or endorsed by Google.</p>
+
+<footer>Buddy Labs PH &middot; <a href="mailto:buddylabsph@gmail.com">buddylabsph@gmail.com</a></footer>
+</main>
+</body>
+</html>
